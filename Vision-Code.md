@@ -57,3 +57,9 @@ public class Test {
 	}
 }
 ```
+```
+Using 64 px for tape width, should print 6 ft
+6ft 0.56in
+Using 39 px for tape width, should print 10 ft
+9ft 11.07in
+```
