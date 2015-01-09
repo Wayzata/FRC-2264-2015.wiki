@@ -1,5 +1,6 @@
 # Maths #
 ![](http://i.imgur.com/WKMDGPB.jpg)
+Note: `p2` is the same as `w/2`.  
 `tan Θ = l / d` -> `d = l / (tan θ)`  
 `l / p2 = 7 / p1` -> `l = 7 * p2 / p1`  
 `d = (p2 * 7) / (p1 * tan θ)`
