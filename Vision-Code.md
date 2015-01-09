@@ -1,3 +1,6 @@
+# Maths #
+![](http://i.imgur.com/WKMDGPB.jpg)
+# Current Broken Code #
 ```java
 public class Test {
 	/* MEASUREMENTS:
@@ -29,3 +32,5 @@ Using 39 px for tape width, should print 10 ft
 theta(6) = 1.4010180528265581
 theta(10) = 1.3984171173985271
 ```
+# Notes #
+`Math.tan()` takes a value in __radians__, not degrees.
