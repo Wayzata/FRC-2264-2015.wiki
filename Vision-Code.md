@@ -1,21 +1,21 @@
 # Maths #
 ![](http://i.imgur.com/WKMDGPB.jpg)
-Note: `p1` is `p` above, `p2` is `w/2` above.
+Note: `p₁` is `p` above, `p₂` is `w/2` above.
 
 `tan Θ = l / d` → `d = l / (tan θ)`
 
-`l / p2 = 7 / p1` → `l = 7 * p2 / p1`
+`l / p₂ = 7 / p₁` → `l = 7 * p₂ / p₁`
 
-`d = (p2 * 7) / (p1 * tan θ)`
+`d = (p₂ * 7) / (p₁ * tan θ)`
 
 To simplify calculations:
 
-`d = k / p1`
+`d = k / p₁`
 
-`k = 7 * p2 / (tan θ)`
+`k = 7 * p₂ / (tan θ)`
 
 # Measurements #
-| d (ft) | p1 (pixels) | p2 (pixels) |
+| d (ft) | p₁ (pixels) | p₂ (pixels) |
 |:------:|:-----------:|:-----------:|
 | 6ft    | 64px        | 320px       |
 | 10ft   | 39px        | 320px       |
@@ -51,7 +51,7 @@ public class Test {
 		int ft = 0;
 		while(in > 1.0) {
 			--in;
-			ft++;
+			++ft;
 		}
 		return String.format("%dft %.02fin", ft, in*12);
 	}
