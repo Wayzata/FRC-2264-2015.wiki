@@ -29,3 +29,31 @@ To simplify calculations:
 k = 7 * 320 / 0.48236632331321555
   = 4643.773604703946
 ```
+
+# !!Working!! Test Code #
+```java
+import java.util.function.UnaryOperator;
+
+public class Test {
+	private static final double k = 4643.773604703946; // Check the wiki.
+	public static final Double getDistanceFromTapeWidth(double tapeWidth) {
+		return k / tapeWidth;
+	}
+	
+	public static void main(String ... args) {
+		System.out.println("Using 64 px for tape width, should print 6 ft");
+		System.out.println(getImperialFtToFtIn(getDistanceFromTapeWidth(64.0) / 12));
+		System.out.println("Using 39 px for tape width, should print 10 ft");
+		System.out.println(getImperialFtToFtIn(getDistanceFromTapeWidth(39.0) / 12));
+	}
+	
+	public static String getImperialFtToFtIn(double in) {
+		int ft = 0;
+		while(in > 1.0) {
+			--in;
+			ft++;
+		}
+		return String.format("%dft %.02fin", ft, in*12);
+	}
+}
+```
