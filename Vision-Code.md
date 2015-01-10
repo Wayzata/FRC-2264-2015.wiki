@@ -30,7 +30,7 @@ k = 7 * 320 / 0.48236632331321555
   = 4643.773604703946
 ```
 
-# !!Working!! Test Code #
+# ‼Working‼ Test Code #
 ```java
 import java.util.function.UnaryOperator;
 
