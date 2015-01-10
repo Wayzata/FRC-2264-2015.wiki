@@ -16,3 +16,9 @@ Examples:
 `imageWidth_px`
 `robotSpeed_ft$s`
 `leftFrontWheelAcceleration_ft$s2`
+
+# Whitespace #
+
+Spaces between operators and operands. No spaces between function names, `if`, `for`, etc.
+
+Tabs for indentation, spaces for alignment. This tabs/spaces system is also known as "smart tabs".
