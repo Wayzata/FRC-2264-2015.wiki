@@ -1,1 +1,2 @@
 [WPILibJ documentation](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+[Lambdas (and other Java 8 stuff) presentation](https://docs.google.com/presentation/d/1JbfyBs7VYD6Wf6y9gDDJLzSkRY4hKXLjCLLG2zx5jws/edit?usp=sharing)
