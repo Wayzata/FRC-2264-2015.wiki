@@ -15,4 +15,4 @@ Examples:
 
 `imageWidth_px`
 `robotSpeed_ft$s`
-`leftFrontWheelAcceleration_ft2$s`
+`leftFrontWheelAcceleration_ft$s2`
