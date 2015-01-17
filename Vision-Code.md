@@ -10,9 +10,9 @@ Note: `p₁` is `p` above, `p₂` is `w/2` above.
 
 To simplify calculations:
 
-`d = k / p₁`
-
 `k = 7 * p₂ / (tan θ)`
+
+`d = k / p₁`
 
 # Measurements #
 | d (ft) | p₁ (pixels) | p₂ (pixels) |
