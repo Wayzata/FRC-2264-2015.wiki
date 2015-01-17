@@ -1,6 +1,4 @@
 # Maths #
-![](http://imgur.com/dzGIHsA)
-![](http://imgur.com/QOhtQUJ)
 ![](http://i.imgur.com/WKMDGPB.jpg)
 Note: `p₁` is `p` above, `p₂` is `w/2` above.
 
@@ -21,6 +19,9 @@ To simplify calculations:
 |:------:|:-----------:|:-----------:|
 | 6ft    | 64px        | 320px       |
 | 10ft   | 39px        | 320px       |
+
+![6ft](http://i.imgur.com/QOhtQUJ.jpg)
+![10ft](http://i.imgur.com/dzGIHsA.jpg)
 
 # Calculations #
 `θ = 0.4494414136841716 radians` for the webcam we're using.
