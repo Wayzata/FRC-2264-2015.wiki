@@ -1,4 +1,6 @@
 # Maths #
+![](http://imgur.com/dzGIHsA)
+![](http://imgur.com/QOhtQUJ)
 ![](http://i.imgur.com/WKMDGPB.jpg)
 Note: `p₁` is `p` above, `p₂` is `w/2` above.
 
