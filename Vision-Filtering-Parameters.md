@@ -4,15 +4,18 @@ Set 2
 -----
 
 This set seems to work best.
-    H: 34 - 60
-    S: 57 - 259
-    V: 64 - 254
-
+```
+H: 34 - 60
+S: 57 - 259
+V: 64 - 254
+```
 
 Set 1
 -----
 
 This set was made without using "hey, what if I" methodology.
-    H: 27 - 50
-    S: 64 - 257
-    V: 52 - 254
+```
+H: 27 - 50
+S: 64 - 257
+V: 52 - 254
+```
