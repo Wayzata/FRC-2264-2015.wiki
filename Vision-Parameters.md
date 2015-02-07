@@ -1,3 +1,11 @@
+Camera Settings
+===============
+
+Camera Angle: `51.50219228499263`
+
+Filtering
+=========
+
 I wrote some code to "randomly" calibrate the robot's HSV filtering parameters until it got a good contrast. I have 2 sets:
 
 Set 2
